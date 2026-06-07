@@ -1,5 +1,10 @@
 # 🧹 screenshot-janitor
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-blue)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-8A2BE2)
+[![GitHub stars](https://img.shields.io/github/stars/MECoban/screenshot-janitor?style=social)](https://github.com/MECoban/screenshot-janitor/stargazers)
+
 A [Claude Code](https://claude.com/claude-code) plugin that keeps your Desktop clean.
 
 You share a lot of screenshots with Claude during a session — and they pile up
@@ -9,6 +14,13 @@ Approve, and they're gone (recoverable from the Trash). Decline, and it won't
 nag you again.
 
 > Safe by design: it **never** runs `rm`. Files go to the system Trash and can be restored.
+
+## Demo
+
+<!-- Record a short clip of the end-of-session "clean up?" prompt, save it as docs/demo.gif, then uncomment the line below: -->
+<!-- ![screenshot-janitor in action](docs/demo.gif) -->
+
+> 🎥 _Demo GIF coming soon._ The end-of-session flow: Claude asks **"move these N screenshots to the Trash?"** → you approve → done.
 
 ---
 
