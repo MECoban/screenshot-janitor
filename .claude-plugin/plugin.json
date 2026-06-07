@@ -16,6 +16,5 @@
     "linux",
     "hooks",
     "skill"
-  ],
-  "hooks": "./hooks/hooks.json"
+  ]
 }
