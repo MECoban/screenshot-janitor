@@ -1,0 +1,14 @@
+{
+  "name": "mecoban",
+  "owner": {
+    "name": "MECoban",
+    "url": "https://github.com/MECoban"
+  },
+  "plugins": [
+    {
+      "name": "screenshot-janitor",
+      "source": "./",
+      "description": "Find and clean up screenshots accumulated during each Claude Code session — asks for approval, moves them to the Trash (recoverable). macOS + Linux, zero dependencies."
+    }
+  ]
+}
