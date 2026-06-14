@@ -1,5 +1,6 @@
 {
   "name": "mecoban",
+  "description": "Housekeeping plugins for Claude Code by MECoban — starting with screenshot-janitor, per-session screenshot cleanup.",
   "owner": {
     "name": "MECoban",
     "url": "https://github.com/MECoban"
